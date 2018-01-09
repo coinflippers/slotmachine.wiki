@@ -2,6 +2,6 @@ Welcome to the slotmachine wiki!
 
 Installation steps:  
 [1. Set up Openstack](https://github.com/coinflippers/continuous-delivery/wiki/Initial-setup-of-openstack)  
-2. Set up circle CI for project pipeline  
+[2. Set up circle CI for project pipeline](https://github.com/coinflippers/slotmachine/wiki/CircleCI)  
 3. Configure Jenkins for studentrepo pipeline  
 [4. Configure SlackTestAPI Slack application](https://github.com/coinflippers/slotmachine/wiki/Setting-up-and-using-the-SlackTestAPI)  
