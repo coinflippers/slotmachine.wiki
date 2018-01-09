@@ -3,19 +3,23 @@ A slack application needs to be created for the application:
 
 ### Add the following /-commands to the slack app
 **for teachers:**  
-/createexam - https://${slackapi}/exams  
+`/createexam - https://${slackapi}/exams`  
 **for students:**  
-/bookexam - https://${slackapi}/exams/book  
-/myexamtime - https://${slackapi}/users/exams  
+`/bookexam - https://${slackapi}/exams/book`  
+`/myexamtime - https://${slackapi}/users/exams`  
 
 
 **Temporary /-commands this could be created with a script (the same script the teachers use for generating github repos?)**  
 **for teachers:**  
-/addusers - https://${slackapi}/users  
-/initcourse - https://${slackapi}/courses  
+`/addusers - https://${slackapi}/users`  
+`/initcourse - https://${slackapi}/courses`  
 **for students:**  
-/addrepo - https://${slackapi}/exams  
-/whatsmyname - https://${slackapi}/users/whatsmyname  
+`/addrepo - https://${slackapi}/exams`  
+`/whatsmyname - https://${slackapi}/users/whatsmyname`  
+
+### Interactive Component  
+set to:
+`https://coinflippers-fredriko83.c9users.io/interactivecomp`
 
 ### Setting up the API to the point where the imaginary script would finish
 from a channel with the 0dv000-test structure as a teacher init the course by  
