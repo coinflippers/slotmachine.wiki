@@ -6,6 +6,7 @@ A slack application needs to be created for the application:
 /createexam - https://${slackapi}/exams  
 **for students:**  
 /bookexam - https://${slackapi}/exams/book  
+/myexamtime - https://${slackapi}/users/exams  
 
 
 **Temporary /-commands this could be created with a script (the same script the teachers use for generating github repos?)**  
@@ -14,7 +15,7 @@ A slack application needs to be created for the application:
 /initcourse - https://${slackapi}/courses  
 **for students:**  
 /addrepo - https://${slackapi}/exams  
-/whatsmyname - https://${slackapi}/users/whatsmyname
+/whatsmyname - https://${slackapi}/users/whatsmyname  
 
 ### Setting up the API to the point where the imaginary script would finish
 from a channel with the 0dv000-test structure as a teacher init the course by  
