@@ -32,3 +32,13 @@ When the teachers thinks it's time to schedule an exam run:
 On each release a student does the tests will be run on the CI server and depending on the results a message will be sent to the student either with which tests failed or with the good news that they now can book an examtime.  
 The student then books an exam by:  
 `/bookexam` and chooses a time from the list.
+
+### Structures to follow
+The name of the github organization and the Slack channel name need to match upto the "-"
+e.g  
+github org name    = 0dv000  
+slack channel name = 0dv000-test  
+
+The repo name needs to have the following naming convention:
+`ab000cd-exam-1`  
+exam could be any word and the number could be any number.
