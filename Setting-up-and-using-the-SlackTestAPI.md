@@ -19,7 +19,7 @@ A slack application needs to be created for the application:
 
 ### Interactive Component  
 set to:
-`https://coinflippers-fredriko83.c9users.io/interactivecomp`
+`https://${slackapi}/interactivecomp`
 
 ### Setting up the API to the point where the imaginary script would finish
 from a channel with the 0dv000-test structure as a teacher init the course by  
