@@ -1,5 +1,3 @@
-# CircleCI Setup
-
 ## Setup
 
 First you need to set up your staging and production machines. See the other guides in this wiki. You'll need to make some changes to the Ansible files so that they point to the correct machines.
