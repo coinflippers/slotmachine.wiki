@@ -1,72 +1,64 @@
-## Introduction
-
-This pipeline is meant for building Slack app APIs in Node. This guide will help you set up the pipeline for your own projects!
-
-## Prerequisites
-
-The pipeline is meant for an API built in Node/Express/Mongoose and uses Docker heavily. Your project must therefore be written using these frameworks and you must have a Dockerfile that builds your application. We recommend using Jest for testing but another testing framework should work fine.
-
-Please see environment variables at the bottom of the guide to know what you need to start building!
-
-## Project Structure
-
-The files that CircleCI cares about are the following:
-
-```
-.
-├── __tests__
-│   ├── integration
-│   │   └── foo.test.js
-│   └── unit
-│       └── bar.test.js
-├── .circleci
-│   └── config.yml
-├── devops
-│   ├── environments
-│   │   ├── production
-│   │   │   ├── host_vars
-│   │   │   │   └── foo
-│   │   │   └── inventory.yml
-│   │   └── staging
-│   │       ├── host_vars
-│   │       │   └── foo
-│   │       └── inventory.yml
-│   ├── roles
-│   │   └── foo
-│   └── site.yml
-├── docker-compose-test.yml
-├── Dockerfile
-└── package.json
-```
+# CircleCI Setup
 
 ## Setup
 
-To set up the CircleCI continuous integration pipeline, follow these steps.
+First you need to set up your staging and production machines. See the other guides in this wiki. You'll need to make some changes to the Ansible files so that they point to the correct machines.
+
+In `devops/environments/staging/inventory.yml`, change `ansible_hostname` to the appropriate IP of the Openstack staging machine.
+
+In `devops/environments/production/inventory.yml`, change `ansible_hostname` to the appropriate IP of the Openstack production machine.
+
+Don't commit anything yet! Save it for when the pipeline is all set up.
+
+To set up the slotmachine CircleCI continuous integration pipeline, follow these steps.
 
 * First, connect your GitHub account to [CircleCI](https://www.circleci.com).
 * Then, in the "Add Project" section of the CircleCI dashboard, click on the repo you wish to add to CircleCI.
 * Since you already have a config.yml file, all you need to do is click on "Start Building."
-* Add the environment variables in the project settings.
-* Success! The repo will start building.
+* You'll need to cancel the build as soon as it starts because the environment variables are missing!
+* Add the environment variables in the project settings. See below.
+* Success! The project will start building as soon as you push a commit to the repo.
 
 ## Environment variables:
 
-The following environment variables need to be entered in CircleCI, in Environment Variables under the project settings. If the column "Required value" is not empty, the variable **must** be set to this value
+The following environment variables need to be entered into CircleCI, in Environment Variables under the project settings (Projects -> click the gear to the right of the project name). If the column "Required value" is not empty, the variable **must** be set to this value. It's probably faster to use [the API](https://circleci.com/docs/api/v1-reference/#add-environment-variable). See below the table for a JSON document you can edit and send into the API.
 
 | Name                                | Required value | Description                                                                           |
 |-------------------------------------|----------------|---------------------------------------------------------------------------------------|
-| ANSIBLE_HOSTNAME                    |                | the name of the machine where the API lives in Ansible                                |
+| ANSIBLE_HOSTNAME                    | slotmachine    | the name of the host machine in Ansible                              |
 | ANSIBLE_HOST_KEY_CHECKING           | False          | to make sure Ansible does not fail because of host key checking                       |
-| DOCKER_HUB_CONTAINER_NAME           |                | the name of the container to upload to Docker Hub                                     |
-| DOCKER_USER                         |                | Docker Hub username                                                                   |
-| DOCKER_PASSWORD                     |                | Docker Hub password                                                                   |
-| GITHUB_TOKEN                        |                | GitHub webhook token for organization                                                 |
-| GITHUB_WEBHOOK_RES_URL              |                | GitHub webhook response URL                                                           |
+| DOCKER_HUB_CONTAINER_NAME           |                | the name of the container to upload to Docker Hub.                                    |
+| DOCKER_USER                         |                | Your Docker Hub username                                                                   |
+| DOCKER_PASSWORD                     |                | Your Docker Hub password                                                                   |
+| GITHUB_TOKEN                        |                | GitHub auth token for student repo organization/user with privileges in the organization                                                 |
 | JENKINS_USERNAME                    |                | Jenkins username                                                                      |
 | JENKINS_PASSWORD                    |                | Jenkins password                                                                      |
-| JENKINS_URL                         |                | Jenkins URL                                                                           |
+| JENKINS_URL                         |                | Openstack Jenkins machine URL                                                                           |
 | SLACK_API_TOKEN_STAGING             |                | Slack API token used in staging environment. Starts with xoxp-                        |
 | SLACK_API_TOKEN_PRODUCTION          |                | See above, but for production                                                         |
 | SLACK_VERIFICATION_TOKEN_STAGING    |                | Slack verification token used in staging environment. Found under "basic information" |
-| SLACK_VERIFICATION_TOKEN_PRODUCTION |                | See above, but for production                                                         |
+| SLACK_VERIFICATION_TOKEN_PRODUCTION |                | See above, but for production app                                                        |
 | PRODUCTION_URL | | The domain name/IP of the API in production. Needed for the smoke test to know what server to curl |
+| STAGING_URL | | See above, but for staging |
+| WORKING_DIRECTORY | /usr/src/app | Working directory of the API Docker container |
+
+```JSON
+{
+  "ANSIBLE_HOSTNAME":"slotmachine",
+  "ANSIBLE_HOST_KEY_CHECKING":"False",
+  "DOCKER_HUB_CONTAINER_NAME":"",
+  "DOCKER_USER":"",
+  "DOCKER_PASSWORD":"",
+  "GITHUB_TOKEN":"",
+  "JENKINS_USERNAME":"",
+  "JENKINS_PASSWORD":"",
+  "JENKINS_URL":"",
+  "SLACK_API_TOKEN_STAGING":"",
+  "SLACK_API_TOKEN_PRODUCTION":"",
+  "SLACK_VERIFICATION_TOKEN_STAGING":"",
+  "SLACK_VERIFICATION_TOKEN_PRODUCTION":"",
+  "PRODUCTION_URL":"",
+  "STAGING_URL":"",
+  "WORKING_DIRECTORY":"/usr/src/app"
+}
+```
