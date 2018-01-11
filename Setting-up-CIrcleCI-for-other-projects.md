@@ -1,4 +1,7 @@
 # Introduction
+
+**This guide is in BETA**
+
 This pipeline is meant for building Slack app APIs in Node. This guide will help you set up the pipeline for your own projects! It should work just fine for any Node API you wish to build, however.
 
 # Prerequisites
@@ -30,6 +33,8 @@ The files that CircleCI cares about are the following:
 │   │       └── inventory.yml
 │   ├── roles
 │   │   └── foo
+│   │       └── tasks
+│   │           └── main.yml
 │   └── site.yml
 ├── docker-compose-test.yml
 ├── Dockerfile
@@ -47,22 +52,32 @@ To set up the CircleCI continuous integration pipeline, follow these steps.
 * Success! The repo will start building.
 * Check the workflows page to see the pipeline in action.
 
-# Environment variables:
-The following environment variables need to be entered in CircleCI, in Environment Variables under the project settings. If the column "Required value" is not empty, the variable must be set to this value
 
-Name	Required value	Description
-ANSIBLE_HOSTNAME		the name of the machine where the API lives in Ansible
-ANSIBLE_HOST_KEY_CHECKING	False	to make sure Ansible does not fail because of host key checking
-DOCKER_HUB_CONTAINER_NAME		the name of the container to upload to Docker Hub
-DOCKER_USER		Docker Hub username
-DOCKER_PASSWORD		Docker Hub password
-GITHUB_TOKEN		GitHub webhook token for organization
-GITHUB_WEBHOOK_RES_URL		GitHub webhook response URL
-JENKINS_USERNAME		Jenkins username
-JENKINS_PASSWORD		Jenkins password
-JENKINS_URL		Jenkins URL
-SLACK_API_TOKEN_STAGING		Slack API token used in staging environment. Starts with xoxp-
-SLACK_API_TOKEN_PRODUCTION		See above, but for production
-SLACK_VERIFICATION_TOKEN_STAGING		Slack verification token used in staging environment. Found under "basic information"
-SLACK_VERIFICATION_TOKEN_PRODUCTION		See above, but for production
-PRODUCTION_URL		The domain name/IP of the API in production. Needed for the smoke test to know what server to curl
+# Environment variables:
+The following environment variables need to be entered into CircleCI, in Environment Variables under the project settings (Projects -> click the gear to the right of the project name). If the column "Required value" is not empty, the variable **must** be set to this value. It's probably faster to use [the API](https://circleci.com/docs/api/v1-reference/#add-environment-variable). See below the table for a JSON document you can edit and send into the API.
+
+You can skip any variables with PRODUCTION in the name if you are not planning on setting up a production machine yet. Just don't click on the "release" step in the CircleCI dashboard because it **will** fail!
+
+| Name                                | Required value | Description                                                                           |
+|-------------------------------------|----------------|---------------------------------------------------------------------------------------|
+| ANSIBLE_HOSTNAME                    |    | the name of the host machine in Ansible                              |
+| ANSIBLE_HOST_KEY_CHECKING           | False          | to make sure Ansible does not fail because of host key checking                       |
+| DOCKER_HUB_CONTAINER_NAME           |                | the name of the container to upload to Docker Hub.                                    |
+| DOCKER_USER                         |                | Your Docker Hub username                                                                   |
+| DOCKER_PASSWORD                     |                | Your Docker Hub password                                                                   |
+| STAGING_URL | | The domain name/IP of the API in staging. |
+| PRODUCTION_URL | | See above, but for production |
+| WORKING_DIRECTORY | | Working directory of the API Docker container |
+
+```JSON
+{
+  "ANSIBLE_HOSTNAME":"",
+  "ANSIBLE_HOST_KEY_CHECKING":"False",
+  "DOCKER_HUB_CONTAINER_NAME":"",
+  "DOCKER_USER":"",
+  "DOCKER_PASSWORD":"",
+  "PRODUCTION_URL":"",
+  "STAGING_URL":"",
+  "WORKING_DIRECTORY":""
+}
+```
