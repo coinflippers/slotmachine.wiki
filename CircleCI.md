@@ -22,7 +22,7 @@ To set up the slotmachine CircleCI continuous integration pipeline, follow these
 
 The following environment variables need to be entered into CircleCI, in Environment Variables under the project settings (Projects -> click the gear to the right of the project name). If the column "Required value" is not empty, the variable **must** be set to this value. It's probably faster to use [the API](https://circleci.com/docs/api/v1-reference/#add-environment-variable). See below the table for a JSON document you can edit and send into the API.
 
-You can skip any variables with PRODUCTION in the name if you are not planning on setting up a production machine. Just don't click on the "release" step in the CircleCI because it **will** fail!
+You can skip any variables with PRODUCTION in the name if you are not planning on setting up a production machine. Just don't click on the "release" step in the CircleCI dashboard because it **will** fail!
 
 | Name                                | Required value | Description                                                                           |
 |-------------------------------------|----------------|---------------------------------------------------------------------------------------|
