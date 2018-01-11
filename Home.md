@@ -7,6 +7,8 @@ Installation steps:
 4. [Configure Jenkins for studentrepo pipeline](https://github.com/coinflippers/slotmachine/wiki/Jenkins)  
 5. [Configure SlackTestAPI Slack application](https://github.com/coinflippers/slotmachine/wiki/Setting-up-and-using-the-SlackTestAPI)  
 
+-----------
+
 [Setting up the pipeline for other projects](https://github.com/coinflippers/slotmachine/wiki/Setting-up-CIrcleCI-for-other-projects) **BETA**
 
 Note that the repo is not ready to be used for other projects yet.
