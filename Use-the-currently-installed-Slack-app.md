@@ -60,11 +60,10 @@ The teachers can use `/listexams` to show all the booked exam times
 The student can see their booked exam time by `/whatsmyname`  
 
 ### Structures to follow
-The name of the github organization and the Slack channel name need to match up to the "-"
-e.g  
-github org name    = 0dv000  
-slack channel name = 0dv000-test  
+The name of the github organization and the Slack channel name need to match up to the "-" e.g:  
+
+* GitUub org name = 0dv000  
+* Slack channel name = 0dv000-test  
 
 The repo name needs to have the following naming convention:
-`ab000cd-exam-1`  
-exam could be any word and the number could be any number.
+`ab000cd-exam-1` (exam could be any word and the number could be any number)
