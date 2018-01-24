@@ -1,6 +1,6 @@
 ### Join the Slack workspace
 
-instructions go here
+* [https://coinflippers.slack.com](https://coinflippers.slack.com)
 
 ### Slack commands
 
