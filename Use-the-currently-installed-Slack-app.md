@@ -44,17 +44,23 @@ Then add the repos that needs a webhook for the release event:
 
 Again, these slash commands are for testing purposes and shouldn't be a part of the application once it's deployed on coursepress.
 
-### How to use the API once a course started  
-When the teachers thinks it's time to schedule an exam run:  
-`/createexam` and follow the instructions in the dialog  
-On each release a student does the tests will be run on the CI server and depending on the results a message will be sent to the student either with which tests failed or with the good news that they now can book an examtime.  
-The student then books an exam by:  
-`/bookexam` and chooses a time from the list.  
+### How to use the API once a course started
+
+When the teachers thinks it's time to schedule an exam run:
+
+* `/createexam` and follow the instructions in the dialog
+
+On each release a student does the tests will be run on the CI server and depending on the results a message will be sent to the student either with which tests failed or with the good news that they now can book an examtime.
+
+The student then books an exam by:
+
+* `/bookexam` and chooses a time from the list.
+
 The teachers can use `/listexams` to show all the booked exam times  
 The student can see their booked exam time by `/whatsmyname`  
 
 ### Structures to follow
-The name of the github organization and the Slack channel name need to match upto the "-"
+The name of the github organization and the Slack channel name need to match up to the "-"
 e.g  
 github org name    = 0dv000  
 slack channel name = 0dv000-test  
