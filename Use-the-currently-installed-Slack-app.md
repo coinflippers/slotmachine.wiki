@@ -1,10 +1,11 @@
 ### Join the Slack workspace
 
 * [https://coinflippers.slack.com](https://coinflippers.slack.com)
+* Run `/whatsmyname` in Slack and create a repository in the `https://github.com/0dv000` organization named `<yourname>-exam-1`.
 
 ### Setting up the API to the point where the imaginary script would finish
 
-From a channel with the 0dv000-test structure as a teacher init the course by issuing:
+From the channel called 0dv000, as a teacher init the course by issuing:
 
 * `/initcourse`
 
