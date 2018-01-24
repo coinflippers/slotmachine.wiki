@@ -34,7 +34,7 @@ From a channel with the 0dv000-test structure as a teacher init the course by is
 
 Add all the students in the course by:
 
-* `addusers ab224cd de224fg`
+* `/addusers ab224cd de224fg`
 
 The names added should correspond with the user.name in slack which would be the LNU-username (ab224cd) in the coursepress Slack workspace. Your workspace username can be found by using `/whatsmyname`.
 
