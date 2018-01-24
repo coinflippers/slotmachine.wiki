@@ -6,25 +6,29 @@
 
 **IMPORTANT!!** Add `production-` or `staging-` before each command with a hyphen to access the staging or production machine respectively. For example: `/staging-createexam` to create an exam.
 
-**for teachers:**  
-`/createexam`  
-`/listexams`  
+**For teachers:**
 
-**for students:**  
-`/bookexam`  
-`/myexamtime`  
+* `/createexam`  
+* `/listexams`  
+
+**For students:**
+
+* `/bookexam`  
+* `/myexamtime`  
 
 **Temporary /-commands that could be created with a script (the same script the teachers use for generating github repos?)
 for teachers:**  
-`/addusers`  
-`/initcourse`  
+* `/addusers`  
+* `/initcourse`  
 
-**for students:**  
-`/addrepo`  
-`/whatsmyname`  
+**For students:**
+
+* `/addrepo`  
+* `/whatsmyname`  
 
 ### Setting up the API to the point where the imaginary script would finish
-from a channel with the 0dv000-test structure as a teacher init the course by  
+
+From a channel with the 0dv000-test structure as a teacher init the course by  
 `/initcourse`  
 Add all the students in the course by:  
 `addusers ab224cd de224fg`  
