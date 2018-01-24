@@ -4,7 +4,7 @@ instructions go here
 
 ### Slack commands
 
-Add production or staging before each command with a hyphen to access the staging or production machine respectively. For example: /staging-createexam to create an exam.
+**IMPORTANT!!** Add production or staging before each command with a hyphen to access the staging or production machine respectively. For example: /staging-createexam to create an exam.
 
 **for teachers:**  
 /createexam  
