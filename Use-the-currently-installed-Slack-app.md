@@ -28,14 +28,21 @@ for teachers:**
 
 ### Setting up the API to the point where the imaginary script would finish
 
-From a channel with the 0dv000-test structure as a teacher init the course by  
-`/initcourse`  
-Add all the students in the course by:  
-`addusers ab224cd de224fg`  
-the names added should correspond with the user.name in slack which would be the LNU-username (ab224cd) in the coursepress Slack workspace. Your workspace username can be found by using /whatsmyname.
-Then add the repos that needs a webhook for the release event
-`/addrepo https://github.com/0dv000/xx000xx-exam-1`  
-Again these slash commands are for testing purposes and shouldn't be a part of the application once it's deployed on coursepress  
+From a channel with the 0dv000-test structure as a teacher init the course by issuing:
+
+* `/initcourse`
+
+Add all the students in the course by:
+
+* `addusers ab224cd de224fg`
+
+The names added should correspond with the user.name in slack which would be the LNU-username (ab224cd) in the coursepress Slack workspace. Your workspace username can be found by using `/whatsmyname`.
+
+Then add the repos that needs a webhook for the release event:
+
+* `/addrepo https://github.com/0dv000/xx000xx-exam-1`
+
+Again, these slash commands are for testing purposes and shouldn't be a part of the application once it's deployed on coursepress.
 
 ### How to use the API once a course started  
 When the teachers thinks it's time to schedule an exam run:  
