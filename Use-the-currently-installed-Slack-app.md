@@ -8,6 +8,7 @@ instructions go here
 
 **for teachers:**  
 `/createexam`  
+`/listexams`  
 
 **for students:**  
 `/bookexam`  
@@ -17,7 +18,6 @@ instructions go here
 for teachers:**  
 `/addusers`  
 `/initcourse`  
-`/listexams`  
 
 **for students:**  
 `/addrepo`  
