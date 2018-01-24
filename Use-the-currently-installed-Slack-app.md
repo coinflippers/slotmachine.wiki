@@ -2,30 +2,6 @@
 
 * [https://coinflippers.slack.com](https://coinflippers.slack.com)
 
-### Slack commands
-
-**IMPORTANT!!** Add `production-` or `staging-` before each command with a hyphen to access the staging or production machine respectively. For example: `/staging-createexam` to create an exam.
-
-**For teachers:**
-
-* `/createexam`  
-* `/listexams`  
-
-**For students:**
-
-* `/bookexam`  
-* `/myexamtime`  
-
-**Temporary /-commands that could be created with a script (the same script the teachers use for generating github repos?)
-for teachers:**  
-* `/addusers`  
-* `/initcourse`  
-
-**For students:**
-
-* `/addrepo`  
-* `/whatsmyname`  
-
 ### Setting up the API to the point where the imaginary script would finish
 
 From a channel with the 0dv000-test structure as a teacher init the course by issuing:
@@ -67,3 +43,27 @@ The name of the github organization and the Slack channel name need to match up 
 
 The repo name needs to have the following naming convention:
 `ab000cd-exam-1` (exam could be any word and the number could be any number)
+
+### Slack commands
+
+**IMPORTANT!!** Add `production-` or `staging-` before each command with a hyphen to access the staging or production machine respectively. For example: `/staging-createexam` to create an exam.
+
+**For teachers:**
+
+* `/createexam`  
+* `/listexams`  
+
+**For students:**
+
+* `/bookexam`  
+* `/myexamtime`  
+
+**Temporary /-commands that could be created with a script (the same script the teachers use for generating github repos?)
+for teachers:**  
+* `/addusers`  
+* `/initcourse`  
+
+**For students:**
+
+* `/addrepo`  
+* `/whatsmyname`  
