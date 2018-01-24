@@ -26,6 +26,8 @@ When the teachers thinks it's time to schedule an exam run:
 
 * `/createexam` and follow the instructions in the dialog. Important: the exam name has to correspond to the repo name, i.e. `exam-1`.
 
+* Use `/listexams` to list the newly created exam. By clicking on the Book button, the available exam meeting times are shown.
+
 On each release a student does the tests will be run on the CI server and depending on the results a message will be sent to the student either with which tests failed or with the good news that they now can book an examtime.
 
 The student then books an exam by:
