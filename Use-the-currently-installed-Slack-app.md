@@ -6,19 +6,20 @@ instructions go here
 
 Add production or staging before each command with a hyphen to access the staging or production machine respectively. For example: /staging-createexam to create an exam.
 
-for teachers:  
+**for teachers:**  
 /createexam  
-for students:  
+
+**for students:**  
 /bookexam  
 /myexamtime  
 
-Temporary /-commands that could be created with a script (the same script the teachers use for generating github repos?)
-for teachers:  
+**Temporary /-commands that could be created with a script (the same script the teachers use for generating github repos?)
+for teachers:**  
 /addusers  
 /initcourse  
 /listexams  
 
-for students:  
+**for students:**  
 /addrepo  
 /whatsmyname  
 
