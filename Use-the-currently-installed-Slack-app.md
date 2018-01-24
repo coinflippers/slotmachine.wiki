@@ -6,21 +6,21 @@ instructions go here
 
 Add production or staging before each command with a hyphen to access the staging or production machine respectively. For example: /staging-createexam to create an exam.
 
-for teachers:
-/createexam
-for students:
-/bookexam
-/myexamtime
+for teachers:  
+/createexam  
+for students:  
+/bookexam  
+/myexamtime  
 
 Temporary /-commands that could be created with a script (the same script the teachers use for generating github repos?)
-for teachers:
-/addusers
-/initcourse
-/listexams
+for teachers:  
+/addusers  
+/initcourse  
+/listexams  
 
-for students:
-/addrepo
-/whatsmyname
+for students:  
+/addrepo  
+/whatsmyname  
 
 Setting up the API to the point where the imaginary script would finish
 from a channel with the 0dv000-test structure as a teacher init the course by
