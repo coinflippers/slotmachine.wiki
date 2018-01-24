@@ -13,8 +13,10 @@ A slack application needs to be created for the application:
 **for teachers:**  
 `/addusers - https://${slackapi}/users`  
 `/initcourse - https://${slackapi}/courses`  
+`/listexams - https://${slackapi}/exams/list`  
+
 **for students:**  
-`/addrepo - https://${slackapi}/exams`  
+`/addrepo - https://${slackapi}/repos`  
 `/whatsmyname - https://${slackapi}/users/whatsmyname`  
 
 ### Interactive Component  
