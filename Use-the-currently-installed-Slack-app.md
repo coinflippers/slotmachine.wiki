@@ -1,6 +1,6 @@
 # IMPORTANT!!!
 
-All commands must be preceded with either staging- or production- depending on the environment you wish to test. For example, instead of /whatsmyname, run /staging-whatsmyname or /production-whatsmyname. Slack has auto-completion for slash commands though, so that will help.
+All commands must be preceded with either staging- or production- depending on the environment you wish to test. For example, instead of `/whatsmyname`, run `/staging-whatsmyname` or `/production-whatsmyname`. Slack has auto-completion for slash commands though, so that will help.
 
 ### Join the Slack workspace
 
