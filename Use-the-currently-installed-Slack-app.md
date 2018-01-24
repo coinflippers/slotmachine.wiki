@@ -1,3 +1,3 @@
-# Use the currently installed Slack app
+### Join the Slack workspace
 
 instructions go here
