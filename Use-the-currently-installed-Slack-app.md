@@ -7,7 +7,7 @@ All commands must be preceded with either staging- or production- depending on t
 * [https://coinflippers.slack.com](https://coinflippers.slack.com)
 * Run `/whatsmyname` in Slack and create a repository in the `https://github.com/0dv000` organization named `<yourname>-exam-1`.
 
-### Setting up the API to the point where the imaginary script would finish
+### Initialise the course, add students and their repos
 
 From the channel called 0dv000, as a teacher init the course by issuing:
 
@@ -23,7 +23,7 @@ Then add the repos that needs a webhook for the release event:
 
 * `/addrepo https://github.com/0dv000/xx000xx-exam-1`
 
-Again, these slash commands are for testing purposes and shouldn't be a part of the application once it's deployed on coursepress.
+These Slash commands are for testing purposes and could be scripted for better efficiency.
 
 ### How to use the API once a course started
 
@@ -33,14 +33,14 @@ When the teachers thinks it's time to schedule an exam run:
 
 * Use `/listexams` to list the newly created exam. By clicking on the Book button, the available exam meeting times are shown.
 
-On each release a student does the tests will be run on the CI server and depending on the results a message will be sent to the student either with which tests failed or with the good news that they now can book an examtime.
+On each release a student does, the tests will be run on the CI server and depending on the results a message will be sent to the student either with which tests failed or with the good news that they now can book an exam time.
 
 The student then books an exam by:
 
 * `/bookexam` and chooses a time from the list.
 
-The teachers can use `/listexams` to show all the booked exam times  
-The student can see their booked exam time by `/whatsmyname`  
+The teachers can use `/listexams` to show all the booked exam times.  
+The student can see their booked exam time by `/myexamtime`  
 
 ### Structures to follow
 The name of the github organization and the Slack channel name need to match up to the "-" e.g:  
