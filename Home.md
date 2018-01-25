@@ -2,7 +2,7 @@ Welcome to the slotmachine wiki!
 
 Installation steps:  
 1. [Set up Openstack](https://github.com/coinflippers/continuous-delivery/wiki/Initial-setup-of-openstack)
-2. [Pipeline: Deploying to production](https://github.com/coinflippers/continuous-delivery/wiki/Deploying-to-production)
+2. [Pipeline: Deploying to production](https://github.com/coinflippers/slotmachine/wiki/Deploying-to-production)
 3. The Slack app
    1. **[Use the currently installed Slack app](https://github.com/coinflippers/slotmachine/wiki/Use-the-currently-installed-Slack-app)**
    2. [Create a Slack App for staging (and optionally, one for production)](https://api.slack.com/apps) see step 5 for more info slack app creation.
