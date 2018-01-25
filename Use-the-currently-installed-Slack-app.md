@@ -29,7 +29,7 @@ These Slash commands are for testing purposes and could be scripted for better e
 
 When the teachers thinks it's time to schedule an exam run:
 
-* `/createexam` and follow the instructions in the dialog. **Important**: the exam name has to correspond to the repo name, i.e. `exam-1`.
+* `/createexam` and follow the instructions in the dialog. **Important**: the exam name has to correspond to the repo name, e.g. `exam-1`.
 
 * Use `/listexams` to list the newly created exam. By clicking on the Book button, the available exam meeting times are shown.
 
