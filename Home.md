@@ -3,7 +3,7 @@ Welcome to the slotmachine wiki!
 Installation steps:  
 1. [Set up Openstack](https://github.com/coinflippers/continuous-delivery/wiki/Initial-setup-of-openstack)
 2. The Slack app
-   1. [Use the currently installed Slack app](https://github.com/coinflippers/slotmachine/wiki/Use-the-currently-installed-Slack-app)
+   1. **[Use the currently installed Slack app](https://github.com/coinflippers/slotmachine/wiki/Use-the-currently-installed-Slack-app)**
    2. [Create a Slack App for staging (and optionally, one for production)](https://api.slack.com/apps) see step 5 for more info slack app creation.
 3. [Configure Jenkins for studentrepo pipeline](https://github.com/coinflippers/slotmachine/wiki/Jenkins)
 4. [Set up CircleCI for project pipeline](https://github.com/coinflippers/slotmachine/wiki/CircleCI)  
