@@ -40,7 +40,7 @@ On each release a student does the tests will be run on the CI server and depend
 The student then books an exam by:  
 `/bookexam` and chooses a time from the list.  
 The teachers can use `/listexams` to show all the booked exam times  
-The student can see their booked exam time by `/whatsmyname`  
+The student can see their booked exam time by `/myexamtime`  
 
 ### Structures to follow
 The name of the github organization and the Slack channel name need to match upto the "-"
